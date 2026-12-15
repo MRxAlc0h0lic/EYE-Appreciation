@@ -87,7 +87,7 @@ PEOPLE = [
     ),
     # ------------------------------------------------------------------ 7
     dict(
-        slug="habiba_hossam", ar="حبيبة حسام", en="Habiba Hossam", g="f", tier="special",
+        slug="habiba_hassan", ar="حبيبة حسن", en="Habiba Hassan", g="f", tier="special",
         badge="تقدير خاص",
         title="رسالة شكر من القلب",
         paras=[
