@@ -165,7 +165,7 @@ PEOPLE = [
     ),
     # ------------------------------------------------------------------ 14
     dict(
-        slug="rodai_neamat", ar="روضي نعمات", en="Rodai Neamat", g="f", tier="member",
+        slug="rodina_emad", ar="رودينا عماد", en="Rodina Emad", g="f", tier="member",
         badge="عضوة في EYE",
         title="شكراً على وجودك",
         paras=[

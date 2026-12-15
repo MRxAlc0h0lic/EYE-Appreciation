@@ -42,8 +42,6 @@ Put the official logo at `assets/logo.png`. It appears automatically on every pa
 1. Edit `build/letters.py`. Each member has `ar` (Arabic name), `en`, `g` (`f`/`m` for gendered Arabic), `title`, `paras`, `exam` and `closing`.
 2. Run `python3 build/generate.py` to rebuild every page and the dashboard.
 
-> ⚠️ Check the Arabic spelling of **Rodai Neamat** (currently `روضي نعمات`). It was written from the English spelling only.
-
 ## Tech
 
 Pure HTML, CSS and vanilla JavaScript. No backend, no external requests, Arabic RTL, mobile-first. Animations turn off automatically for users with "reduce motion" enabled.
