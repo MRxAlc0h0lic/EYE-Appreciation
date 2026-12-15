@@ -1,13 +1,13 @@
 # EYE – Personal Appreciation Experience
 
-15 personal appreciation pages for members of **EYE – Egyptian Youth (المصريون الشباب)**, each with a message from **Eng. Youssif Ahmed Ali Zayed** in Egyptian Arabic.
+14 personal appreciation pages for members of **EYE – Egyptian Youth (المصريون الشباب)**, each with a message from **Eng. Youssif Ahmed Ali Zayed** in Egyptian Arabic, plus 2 standalone English gifts (`fahd.html`, `maryam-sayed.html`) for OR leadership.
 
 ## What's inside
 
 ```
 EYE_Appreciation/
   index.html            ← Organizer dashboard (for you only)
-  pages/                ← One independent page per member (15 files)
+  pages/                ← One independent page per member (14 generated) + 2 standalone gifts (16 files)
   assets/fonts/         ← Cairo Arabic font (offline) + its OFL license
   build/                ← Source: letters.py (all messages) + generate.py
   README.md

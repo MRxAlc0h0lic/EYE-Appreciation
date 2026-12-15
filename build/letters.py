@@ -61,7 +61,7 @@ PEOPLE = [
     ),
     # ------------------------------------------------------------------ 5
     dict(
-        slug="noha_abdelrahman", ar="نهى عبد الرحمن", en="Noha Abdelrahman", g="f", tier="member",
+        slug="noha_abdelrahman", ar="نهى عبد الحليم", en="Noha Abdel Halim", g="f", tier="member",
         badge="عضوة في EYE",
         title="حضورك كان إضافة",
         paras=[
@@ -139,19 +139,6 @@ PEOPLE = [
     ),
     # ------------------------------------------------------------------ 11
     dict(
-        slug="ziad_mahmoud", ar="زياد محمود", en="Ziad Mahmoud", g="m", tier="member",
-        badge="عضو في EYE",
-        title="شكراً إنك كنت معانا",
-        paras=[
-            "شكراً يا زياد على حضورك السيشن الأخيرة. مقدّر وجودك ومشاركتك والطاقة الإيجابية اللي جبتها معاك.",
-            "حبيت أعرّفك إننا داخلين على فترة Freeze مؤقتة لمدة شهر بسبب امتحانات الجامعة.",
-            "وبعدها راجعين إن شاء الله بحماس أكبر وسيشنز أقوى.",
-        ],
-        exam="بالتوفيق في امتحاناتك. ركّز، واشتغل بجد، وآمن بنفسك. إن شاء الله الفترة دي تبقى مليانة إنجازات.",
-        closing="شكراً إنك جزء من EYE.",
-    ),
-    # ------------------------------------------------------------------ 12
-    dict(
         slug="ziad_mohamed", ar="زياد محمد", en="Ziad Mohamed", g="m", tier="member",
         badge="عضو في EYE",
         title="شكراً على حضورك",
@@ -202,6 +189,13 @@ PEOPLE = [
         exam="أتمنالك كل التوفيق في امتحاناتك. ركّزي، واشتغلي بجد، وآمني بنفسك. وزي ما قلتلك: كمّلي.",
         closing="شكراً إنك جزء من EYE، وكمّلي في طريقك.",
     ),
+]
+
+# Standalone gifts: each has its own hand-built page in pages/ (not generated
+# from PEOPLE). Listed here only so index.html shows them in the directory.
+STANDALONE = [
+    dict(slug="fahd", en="Fahd", badge="Vice OR · Vice Operations & Control", tier="special"),
+    dict(slug="maryam-sayed", en="Maryam Sayed", badge="OR Leader · Operations & Control Leader", tier="special"),
 ]
 
 TIPS = {

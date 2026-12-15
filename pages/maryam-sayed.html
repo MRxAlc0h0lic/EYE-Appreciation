@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#040A1C">
+<meta name="description" content="A personal note of respect and appreciation for Maryam Sayed, OR Leader, from Eng. Youssif Ahmed Ali Zayed — EYE Egyptian Youth">
+<title>A Personal Note for Maryam Sayed | EYE</title>
+<style>
+@font-face{font-family:'Cairo';src:url('../assets/fonts/Cairo.ttf') format('truetype');font-weight:200 1000;font-display:swap}
+:root{--navy:#040A1C;--navy2:#0A1A3F;--royal:#1D4ED8;--royal2:#2F6BFF;--cyan:#22E4FF;--cyan2:#7DF3FF;
+--white:#fff;--muted:#B8C7EA;--glass:rgba(255,255,255,.06);--glass-b:rgba(125,243,255,.18);--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Cairo','Segoe UI','Tahoma','Arial',sans-serif;color:var(--white);background:var(--navy);min-height:100vh;min-height:100dvh;line-height:1.85;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-2;background:
+radial-gradient(1100px 760px at 50% -20%,rgba(47,107,255,.5),transparent 60%),
+radial-gradient(900px 600px at 110% 110%,rgba(34,228,255,.16),transparent 60%),
+linear-gradient(170deg,#040A1C 0%,#0A1A3F 55%,#061230 100%);background-size:140% 140%;animation:bgShift 22s ease-in-out infinite alternate}
+@keyframes bgShift{0%{background-position:0% 0%}100%{background-position:100% 100%}}
+.orb{position:fixed;border-radius:50%;filter:blur(60px);opacity:.3;z-index:-1;pointer-events:none}
+.orb.a{width:340px;height:340px;background:var(--royal2);top:-6%;right:-90px;animation:float 16s ease-in-out infinite}
+.orb.b{width:240px;height:240px;background:var(--cyan);bottom:4%;left:-70px;opacity:.2;animation:float 19s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translateY(-30px) scale(1.06)}}
+#particles{position:fixed;inset:0;z-index:-1;pointer-events:none}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:50}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03));border:1px solid var(--glass-b);
+border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .logo{height:40px;width:auto}
+.mark{font-weight:900;letter-spacing:.18em;font-size:1.25rem;direction:ltr;background:linear-gradient(90deg,#fff,var(--cyan2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{display:block;color:var(--muted);font-size:.78rem;line-height:1.4}
+.btn{font-family:inherit;cursor:pointer;border:0;border-radius:999px;color:#03122E;background:linear-gradient(135deg,var(--royal2),var(--cyan));
+font-weight:800;font-size:1.05rem;padding:14px 30px;display:inline-flex;flex-direction:column;align-items:center;line-height:1.35;
+box-shadow:0 0 0 0 rgba(34,228,255,.55),0 12px 30px rgba(34,228,255,.25);transition:transform .25s,box-shadow .25s;min-height:48px}
+.btn small{font-size:.72rem;font-weight:700;opacity:.8;letter-spacing:.04em}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 6px rgba(34,228,255,.12),0 16px 38px rgba(34,228,255,.35)}
+.btn.ghost{background:transparent;color:var(--white);border:1px solid var(--glass-b)}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--cyan2);outline-offset:4px}
+.pill{display:inline-block;border:1px solid var(--glass-b);background:rgba(34,228,255,.08);color:var(--cyan2);border-radius:999px;padding:3px 14px;font-size:.8rem;font-weight:700}
+[hidden]{display:none!important}
+
+/* ---------- opening screen: a beacon of light ---------- */
+.screen{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 20px;position:relative}
+.intro .brand{position:absolute;top:22px;left:22px}
+.intro{background:linear-gradient(180deg,transparent 5%,rgba(125,243,255,.45) 55%,transparent 62%) no-repeat center/2px 100%}
+.eye{width:124px;height:124px;margin-bottom:18px;filter:drop-shadow(0 0 26px rgba(34,228,255,.5));position:relative;z-index:1}
+.eye .r1{transform-origin:60px 60px;animation:spin 40s linear infinite}
+.eye .r2{transform-origin:60px 60px;animation:spinr 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinr{to{transform:rotate(-360deg)}}
+.kicker{color:var(--cyan2);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+.name{font-size:clamp(2.1rem,10vw,4.8rem);max-width:100%;overflow-wrap:anywhere;font-weight:900;line-height:1.2;margin:8px 0 6px;
+background:linear-gradient(180deg,#fff 25%,#A9EEFF);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(34,228,255,.2)}
+.role{color:var(--muted);font-size:1rem;font-weight:600;letter-spacing:.04em}
+.intro .pill{margin:16px 0 30px}
+#openBtn{animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 12px rgba(34,228,255,0),0 12px 40px rgba(34,228,255,.45)}}
+.from{margin-top:22px;color:var(--muted);font-size:.88rem}
+.intro>*{animation:rise .9s both}.intro>*:nth-child(2){animation-delay:.1s}.intro>*:nth-child(3){animation-delay:.2s}.intro>*:nth-child(4){animation-delay:.3s}
+.intro>*:nth-child(5){animation-delay:.4s}.intro>*:nth-child(6){animation-delay:.5s}.intro>*:nth-child(7){animation-delay:.65s}.intro>*:nth-child(8){animation-delay:.8s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.intro.leave{animation:leave .6s forwards}@keyframes leave{to{opacity:0;transform:scale(.96);filter:blur(6px)}}
+
+/* ---------- letter ---------- */
+main{max-width:720px;margin:0 auto;padding:22px 18px 30px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;gap:12px}
+.card{padding:30px 22px;margin-bottom:20px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.label{color:var(--muted);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+
+/* the letter: framed by a gradient rule and an oversized quotation mark */
+.letter{position:relative;overflow:hidden}
+.letter::before{content:"\201C";position:absolute;top:-18px;inset-inline-end:14px;font-size:9rem;font-weight:900;line-height:1;color:rgba(125,243,255,.07);pointer-events:none}
+.letter::after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--cyan),var(--royal2),transparent)}
+.letter h2{font-size:clamp(1.55rem,6vw,2.15rem);font-weight:900;line-height:1.3;margin:6px 0 16px;max-width:22ch}
+.greet{color:var(--cyan2);font-weight:800;font-size:1.15rem;margin-bottom:8px}
+.letter p{font-size:1.05rem;color:#E8EEFF;margin-bottom:14px}
+.letter p:last-child{margin-bottom:0}
+
+/* guiding principles: rules that draw themselves in */
+.principles h3{font-size:1.3rem;font-weight:900;line-height:1.3;margin-bottom:18px}
+.principle{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(125,243,255,.12);position:relative}
+.principle:last-child{border-bottom:1px solid rgba(125,243,255,.12)}
+.principle::before{content:"";position:absolute;top:-1px;left:0;height:1px;width:0;background:linear-gradient(90deg,var(--cyan),var(--royal2));transition:width 1.1s ease}
+.principles.in .principle::before{width:100%}
+.principles.in .principle:nth-child(2)::before{transition-delay:.25s}
+.principles.in .principle:nth-child(3)::before{transition-delay:.5s}
+.principles.in .principle:nth-child(4)::before{transition-delay:.75s}
+.num{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:900;color:#03122E;background:linear-gradient(135deg,var(--royal2),var(--cyan));font-size:.95rem}
+.principle b{display:block;font-size:1.05rem;line-height:1.4}
+.principle span{color:var(--muted);font-size:.93rem;line-height:1.7}
+
+/* closing: a beacon that sends out one ring of light */
+.closing{text-align:center;padding:38px 22px;position:relative;overflow:hidden}
+.beacon{position:relative;width:110px;height:110px;margin:0 auto 18px}
+.beacon .core{position:absolute;inset:34px;border-radius:50%;background:radial-gradient(circle,#fff 0 18%,var(--cyan) 40%,transparent 72%);box-shadow:0 0 30px rgba(34,228,255,.7)}
+.beacon .ring{position:absolute;inset:0;border-radius:50%;border:2px solid var(--cyan);opacity:0;transform:scale(.3)}
+.closing.in .beacon .ring{animation:ring 2.6s ease-out 1 forwards}
+.closing.in .beacon .ring.two{animation-delay:.6s}
+.closing.in .beacon .ring.three{animation-delay:1.2s}
+@keyframes ring{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(1.25)}}
+.closing .big{font-size:clamp(1.25rem,5vw,1.6rem);font-weight:800;line-height:1.55;max-width:26ch;margin:0 auto}
+
+.sign{text-align:center;padding:32px 22px}
+.sign .with{color:var(--muted)}
+.sign .who{font-size:clamp(1.5rem,6vw,2rem);font-weight:900;margin-top:4px;background:linear-gradient(90deg,#fff,var(--cyan2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sign .who-en{color:var(--cyan2);letter-spacing:.06em;font-weight:600;font-size:.95rem}
+.sign .line{width:120px;height:2px;margin:16px auto 0;background:linear-gradient(90deg,transparent,var(--cyan),transparent)}
+.back{text-align:center;margin:28px 0 10px}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:18px 0 8px;line-height:1.7}
+footer .mark{font-size:1rem}
+
+@media (min-width:640px){.card{padding:40px 42px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}
+.principles .principle::before{width:100%}.closing .beacon .ring{display:none}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="orb a"></div><div class="orb b"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<section id="intro" class="screen intro" aria-labelledby="recipient">
+  <div class="brand"><img class="logo" src="../assets/logo.png" alt="EYE" onerror="this.remove()"><div><span class="mark">EYE</span><small>Egyptian Youth · المصريون الشباب</small></div></div>
+  <svg class="eye" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="eg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F6BFF"/><stop offset="1" stop-color="#22E4FF"/></linearGradient></defs>
+    <circle class="r1" cx="60" cy="60" r="56" fill="none" stroke="url(#eg)" stroke-width="1.2" stroke-dasharray="2 6" opacity=".7"/>
+    <circle class="r2" cx="60" cy="60" r="44" fill="none" stroke="url(#eg)" stroke-width="1.5" stroke-dasharray="30 10" opacity=".85"/>
+    <path d="M14 60 Q60 18 106 60 Q60 102 14 60Z" fill="rgba(34,228,255,.06)" stroke="url(#eg)" stroke-width="2.4"/>
+    <circle cx="60" cy="60" r="15" fill="url(#eg)"/><circle cx="54" cy="54" r="4.5" fill="#fff" opacity=".9"/></svg>
+  <p class="kicker">With the highest respect</p>
+  <h1 class="name" id="recipient">Maryam Sayed</h1>
+  <p class="role">OR Leader · Operations &amp; Control Leader</p>
+  <span class="pill">Leadership · Guidance</span>
+  <button class="btn" id="openBtn" type="button">Open Your Message<small>افتح رسالتك</small></button>
+  <p class="from">From Eng. Youssif Ahmed Ali Zayed</p>
+</section>
+
+<main id="letter" hidden>
+  <div class="top"><div class="brand"><img class="logo" src="../assets/logo.png" alt="EYE" onerror="this.remove()"><div><span class="mark">EYE</span><small>Egyptian Youth</small></div></div><span class="pill">OR Leader</span></div>
+
+  <article class="card glass letter reveal" aria-labelledby="letterTitle">
+    <p class="label">A letter of respect</p>
+    <h2 id="letterTitle" tabindex="-1">Leadership that guides, and a presence that matters</h2>
+    <p class="greet">Dear Maryam,</p>
+    <p>Please accept my highest respect and my sincere thanks. As OR Leader, you hold real responsibility for Operations &amp; Control, and the way you carry that responsibility is truly admirable.</p>
+    <p>Leadership of this kind is measured by trust: the trust people place in your judgement, and the confidence they feel when they follow your direction. Your guidance and your support give the team a clear direction and a steady footing.</p>
+    <p>The dedication and commitment you bring to your work do not go unnoticed. You give your time and your effort to the team, and you have a positive impact on the people around you. That impact lasts longer than any single task.</p>
+  </article>
+
+  <section class="card glass principles reveal" aria-labelledby="principlesTitle">
+    <p class="label">What your leadership stands for</p>
+    <h3 id="principlesTitle">Four things I value in your leadership</h3>
+    <div class="principle"><div class="num">01</div><div><b>Guidance</b><span>A clear direction that helps the team see where it is going.</span></div></div>
+    <div class="principle"><div class="num">02</div><div><b>Trust</b><span>The confidence that your word and your judgement can be relied on.</span></div></div>
+    <div class="principle"><div class="num">03</div><div><b>Responsibility</b><span>Carrying the weight of Operations &amp; Control with care and commitment.</span></div></div>
+    <div class="principle"><div class="num">04</div><div><b>Presence</b><span>The value of being there for the people who count on you.</span></div></div>
+  </section>
+
+  <section class="card glass closing reveal" aria-label="Closing message">
+    <div class="beacon" aria-hidden="true"><div class="ring"></div><div class="ring two"></div><div class="ring three"></div><div class="core"></div></div>
+    <p class="big">Thank you for leading with such care, and for the positive difference you make every day.</p>
+  </section>
+
+  <section class="card glass sign reveal" aria-label="Signature">
+    <p class="with">With the highest respect,</p>
+    <p class="who">Youssif Ahmed Ali Zayed</p>
+    <p class="who-en">Eng. · EYE – Egyptian Youth</p>
+    <div class="line"></div>
+  </section>
+
+  <div class="back"><button class="btn ghost" id="backBtn" type="button">Back to the Beginning<small>ارجع للبداية</small></button></div>
+  <footer><span class="mark">EYE</span><br>EYE – Egyptian Youth · المصريون الشباب</footer>
+</main>
+
+<script>
+(function(){
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* floating particles */
+var pc=document.getElementById('particles'),px=pc.getContext('2d'),P=[],W,H,run=true;
+function size(){W=pc.width=innerWidth*devicePixelRatio;H=pc.height=innerHeight*devicePixelRatio}
+size();addEventListener('resize',size);
+for(var i=0;i<(innerWidth<600?28:46);i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*1.8+.4,v:Math.random()*.00025+.00008,a:Math.random()*.5+.2});
+function tick(){if(!run)return;px.clearRect(0,0,W,H);
+P.forEach(function(p){p.y-=p.v;if(p.y<-.02){p.y=1.02;p.x=Math.random()}
+px.beginPath();px.arc(p.x*W,p.y*H,p.r*devicePixelRatio,0,7);px.fillStyle='rgba(125,243,255,'+p.a+')';px.fill()});
+requestAnimationFrame(tick)}
+if(!reduce)tick();
+document.addEventListener('visibilitychange',function(){run=!document.hidden;if(run&&!reduce)tick()});
+
+/* light sparks on open: a slow, upward shower */
+function sparks(){if(reduce)return;var c=document.getElementById('confetti'),x=c.getContext('2d'),d=devicePixelRatio;
+c.width=innerWidth*d;c.height=innerHeight*d;var bits=[];
+for(var i=0;i<70;i++)bits.push({x:c.width/2+(Math.random()-.5)*c.width*.3,y:c.height*.7,vx:(Math.random()-.5)*4*d,vy:(Math.random()*-9-4)*d,r:(Math.random()*2+1.2)*d,c:i%3?'#7DF3FF':'#FFFFFF'});
+var t0=performance.now();(function f(t){var k=(t-t0)/2800;x.clearRect(0,0,c.width,c.height);if(k>1)return;
+bits.forEach(function(b){b.vy+=.12*d;b.vx*=.99;b.x+=b.vx;b.y+=b.vy;x.globalAlpha=1-k;x.beginPath();x.arc(b.x,b.y,b.r,0,7);x.fillStyle=b.c;x.fill()});
+x.globalAlpha=1;requestAnimationFrame(f)})(t0)}
+
+/* reveal on scroll */
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.2}):null;
+function arm(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.remove('in');io?io.observe(el):el.classList.add('in')})}
+
+var intro=document.getElementById('intro'),main=document.getElementById('letter');
+document.getElementById('openBtn').addEventListener('click',function(){
+intro.classList.add('leave');setTimeout(function(){intro.hidden=true;intro.classList.remove('leave');main.hidden=false;scrollTo(0,0);arm();sparks();
+document.getElementById('letterTitle').focus({preventScroll:true})},reduce?0:550)});
+document.getElementById('backBtn').addEventListener('click',function(){main.hidden=true;intro.hidden=false;scrollTo(0,0);document.getElementById('openBtn').focus({preventScroll:true})});
+})();
+</script>
+</body>
+</html>

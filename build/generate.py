@@ -2,7 +2,7 @@
 """Builds EYE_Appreciation/: one independent HTML page per member + index.html."""
 import html, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from letters import PEOPLE, TIPS
+from letters import PEOPLE, STANDALONE, TIPS
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SENDER_AR = "م. يوسف أحمد علي زايد"
@@ -279,16 +279,20 @@ if(navigator.clipboard&&isSecureContext){navigator.clipboard.writeText(url).then
 """
 
 def index_page():
-    special = sum(1 for p in PEOPLE if p["tier"] in ("co", "special"))
+    everyone = PEOPLE + STANDALONE
+    special = sum(1 for p in everyone if p["tier"] in ("co", "special"))
     cards = []
-    for i, p in enumerate(PEOPLE, 1):
+    for i, p in enumerate(everyone, 1):
         t = {"co": "co special", "special": "special", "member": "member"}[p["tier"]]
+        # Standalone gifts have an English-only name; their card shows the role line instead.
+        name = p.get("ar", p["en"])
+        name_en = p["en"] if "ar" in p else "Personal gift"
         cards.append(f"""<article class="pc glass {p['tier']}" data-t="{t}">
   <span class="num">{i:02d}</span>
-  <div class="row">{EYE_SVG.replace('id="eg"', f'id="eg{i}"').replace('url(#eg)', f'url(#eg{i})')}<div><h2>{e(p['ar'])}</h2><p class="en">{e(p['en'])}</p></div></div>
+  <div class="row">{EYE_SVG.replace('id="eg"', f'id="eg{i}"').replace('url(#eg)', f'url(#eg{i})')}<div><h2>{e(name)}</h2><p class="en">{e(name_en)}</p></div></div>
   <span class="pill" style="align-self:flex-start">{e(p['badge'])}</span>
   <div class="actions"><a class="btn" href="pages/{p['slug']}.html">افتح الصفحة<small>Open Page</small></a>
-  <button class="btn ghost copy" type="button" data-href="pages/{p['slug']}.html" aria-label="نسخ رابط صفحة {e(p['ar'])}">نسخ الرابط</button></div>
+  <button class="btn ghost copy" type="button" data-href="pages/{p['slug']}.html" aria-label="نسخ رابط صفحة {e(name)}">نسخ الرابط</button></div>
 </article>""")
     return f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -309,7 +313,7 @@ def index_page():
   <p>رسالة شخصية لكل عضو حضر السيشن الأخيرة، من {e(SENDER_AR)}، قبل فترة الـ Freeze الخاصة بامتحانات الجامعة.</p>
 </section>
 <div class="stats">
-  <div class="stat glass"><b>{len(PEOPLE)}</b><span>رسالة شخصية</span></div>
+  <div class="stat glass"><b>{len(everyone)}</b><span>رسالة شخصية</span></div>
   <div class="stat glass"><b>{special}</b><span>تقدير خاص</span></div>
   <div class="stat glass"><b>30</b><span>يوم Freeze</span></div>
 </div>
@@ -332,9 +336,10 @@ def index_page():
 
 if __name__ == "__main__":
     os.makedirs(os.path.join(ROOT, "pages"), exist_ok=True)
+    # newline="\n": keep LF endings so the output matches the committed files on every OS.
     for p in PEOPLE:
-        with open(os.path.join(ROOT, "pages", p["slug"] + ".html"), "w", encoding="utf-8") as f:
+        with open(os.path.join(ROOT, "pages", p["slug"] + ".html"), "w", encoding="utf-8", newline="\n") as f:
             f.write(member_page(p))
-    with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8", newline="\n") as f:
         f.write(index_page())
-    print("built", len(PEOPLE), "pages + index")
+    print("built", len(PEOPLE), "pages + index (standalone gifts:", len(STANDALONE), ")")
