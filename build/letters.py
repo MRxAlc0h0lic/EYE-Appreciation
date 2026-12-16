@@ -189,14 +189,30 @@ PEOPLE = [
         exam="أتمنالك كل التوفيق في امتحاناتك. ركّزي، واشتغلي بجد، وآمني بنفسك. وزي ما قلتلك: كمّلي.",
         closing="شكراً إنك جزء من EYE، وكمّلي في طريقك.",
     ),
+    # ------------------------------------------------------------------ 16
+    dict(
+        slug="ahmed_osama", ar="أحمد أسامة", en="Ahmed Osama", g="m", tier="special",
+        badge="Vice Head · نائب الهيد",
+        title="شكراً على قيادتك ودعمك",
+        paras=[
+            "شكراً بجد على الدعم والمساندة اللي بتقدّمهم للفريق. وجودك جنب الـ Head كان فرق حقيقي، وإنت دايماً موجود لما الفريق يحتاج حد يساعد ويتابع.",
+            "توجيهك ورأيك كانوا بيوضّحوا الطريق للناس، وده خلّى القرارات تتاخد بثقة أكبر. إنت شريك في القيادة، وتأثيرك واضح في كل حاجة بتشيل فيها مسؤولية.",
+            "داخلين دلوقتي على فترة Freeze مؤقتة لمدة شهر بسبب امتحانات الجامعة، وبعدها راجعين إن شاء الله بطاقة وحماس أكبر وسيشنز أقوى، وإنت جنبنا فيها.",
+        ],
+        exam="ركّز في امتحاناتك واشتغل بهدوء وثقة. نفس الالتزام اللي بتقود بيه الفريق هو اللي هيوصلك للي إنت عايزه. أتمنالك فترة مليانة نجاح.",
+        closing="شكراً إنك جزء من EYE، وشكراً إنك قايد جنب الـ Head.",
+    ),
 ]
 
 # Standalone gifts: each has its own hand-built page in pages/ (not generated
 # from PEOPLE). Listed here only so index.html shows them in the directory.
 STANDALONE = [
-    dict(slug="fahd", en="Fahd", badge="Vice OR · Vice Operations & Control", tier="special"),
-    dict(slug="maryam-sayed", en="Maryam Sayed", badge="OR Leader · Operations & Control Leader", tier="special"),
+    dict(slug="fahd", en="Fahd", badge="Vice Head · Operations & Control", tier="special"),
+    dict(slug="maryam-sayed", en="Maryam Sayed", badge="Head · Operations & Control", tier="special"),
 ]
+
+# Leadership first, in this order, on the index page and in README.md.
+LEADERSHIP = ["maryam-sayed", "ahmed_osama", "fahd"]
 
 TIPS = {
     "f": [
@@ -210,3 +226,8 @@ TIPS = {
         ("✨", "آمن بنفسك", "إنت قدها، وأكتر كمان."),
     ],
 }
+
+if __name__ == "__main__":
+    # `python build/letters.py` builds everything (pages, index.html, README.md).
+    import generate
+    generate.main()
